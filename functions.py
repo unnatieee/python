@@ -17,3 +17,23 @@ def greet_name (first_name , last_name):
 
 greet_name("Dinesh","Solanki")
 
+
+def increment(number , by):
+    return number + by
+
+
+print(increment(2, 1))
+print(increment(2, by =1))
+
+def increment1(number , by = 1):
+    return number + by
+
+
+print(increment1(2))
+
+def increment2(number , by = 1):
+    return number + by
+
+
+print(increment2(2 , 5))
+
